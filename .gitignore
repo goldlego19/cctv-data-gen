@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Data outputs
+data/synth/
+data/yolo/
+data/classify/
+annotations/
+*.mp4
+
+# OS/editor
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+# Ultralytics YOLO detection dataset config
+# Set your train/val/test image and label directories accordingly.
+path: .
+train: data/yolo/images/train
+val: data/yolo/images/val
+test: data/yolo/images/test
+names:
+  - accident_area

@@ -1,0 +1,15 @@
+# Core
+numpy
+opencv-python
+tqdm
+
+# CARLA client (match your installed server version)
+carla==0.9.13
+
+# YOLO + tracking (for candidate generation)
+ultralytics>=8.0.0
+deep-sort-realtime
+
+# Optional helpers
+pillow
+imagehash

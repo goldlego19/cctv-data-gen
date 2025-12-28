@@ -1,0 +1,7 @@
+# Ultralytics YOLO classification dataset config (folder-based)
+train: data/classify/train
+val: data/classify/val
+test: data/classify/test
+names:
+  - normal
+  - accident
